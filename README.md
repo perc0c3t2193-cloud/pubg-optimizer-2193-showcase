@@ -23,7 +23,7 @@ Frame pacing, тяжёлые сцены и загрузка окружения; 
 | Windows x64 CI и запуск окна WebView2 | PASS (внутренний тестовый контур) |
 | Реальная игровая приёмка, измерения A/A–B/B | NOT RUN |
 | Поддерживаемые изменения настроек и проверяемый откат | Запланировано |
-| Публичная программа и продажа | Не доступны |
+| Публичная программа и продажа | Недоступны |
 
 [Подробный статус](docs/STATUS.md) · [Что дальше](docs/ROADMAP.md)
 
@@ -38,7 +38,9 @@ Frame pacing, тяжёлые сцены и загрузка окружения; 
 
 ## Семейство 2193 Studio
 
-[Все проекты](https://github.com/perc0c3t2193-cloud/2193-studio) · [CS2](https://2193.ru/products/cs2/) · [Dota 2](https://2193.ru/products/dota2/) · [PUBG](https://2193.ru/products/pubg/) · [GTA 5](https://2193.ru/products/gta5/) · [Rust Preview](https://2193.ru/products/rust/)
+**GitHub-витрины:** [2193 Studio](https://github.com/perc0c3t2193-cloud/2193-studio) · [CS2](https://github.com/perc0c3t2193-cloud/cs2-optimizer-2193-showcase) · [Dota 2](https://github.com/perc0c3t2193-cloud/dota2-optimizer-2193-showcase) · [PUBG](https://github.com/perc0c3t2193-cloud/pubg-optimizer-2193-showcase) · [GTA 5](https://github.com/perc0c3t2193-cloud/gta5-optimizer-2193-showcase)
+
+**Официальный сайт:** [Rust Preview](https://2193.ru/products/rust/) · [CS2](https://2193.ru/products/cs2/) · [Dota 2](https://2193.ru/products/dota2/) · [PUBG](https://2193.ru/products/pubg/) · [GTA 5](https://2193.ru/products/gta5/)
 
 Вопросы о витрине: [публичная обратная связь](https://github.com/perc0c3t2193-cloud/2193-studio/issues). Не отправляйте приватные конфиги, идентификаторы, ключи, личные данные или сведения об уязвимостях в открытые Issues.
 
@@ -47,6 +49,8 @@ Frame pacing, тяжёлые сцены и загрузка окружения; 
 **PUBG Optimizer · 2193** is an independent Windows performance project in Foundation. The internal desktop interface, read-only Steam discovery and imported frame-time analysis are implemented. Windows x64 CI and WebView2 smoke passed in a hosted test environment. Real game acceptance, measured A/B effects and reversible game-specific settings are pending; no public binaries, sales, source code or FPS-gain claims.
 
 This repository contains public documentation and studio artwork only. It does not contain application code or distribution rights for the software. 2193 Studio is independent and not affiliated with the game publisher, game platform or anti-cheat provider.
+
+[Studio showcase and general feedback](https://github.com/perc0c3t2193-cloud/2193-studio) · [Trust Pack](https://2193.ru/trust/). Do not disclose private configurations, personal data or vulnerability details in public Issues.
 
 ---
 
